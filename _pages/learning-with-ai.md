@@ -101,6 +101,22 @@ searchable book you can read online. Pick a track below.
 
 </div>
 
+## Things to study for post-training and alignment interviews
+
+A focused reading list for RL post-training rounds. My own chapters first, then the
+outside writing they are built on.
+
+<div class="resource-list" markdown="1">
+
+- [LLM Post-Training RL: Interview Study Guide](https://fahimfaisal.info/ml_and_llm_learning/66_frontier_alignment_rl/POST_TRAINING_RL_INTERVIEW_GUIDE.html) &mdash; the whole algorithm family in one pass: the policy gradient derived from the log-derivative trick, RLHF against RLVR, KL estimators and the importance ratio, then REINFORCE, RLOO, TRPO, PPO with GAE, GRPO and its fixes (Dr. GRPO, DAPO, GSPO, TIS, CISPO). Seven runnable code blocks, a rapid-fire Q&amp;A, and a night-before cheat sheet.
+- [Frontier Alignment and RL: Interview Grill](https://fahimfaisal.info/ml_and_llm_learning/66_frontier_alignment_rl/INTERVIEW_GRILL.html) &mdash; 130+ active-recall questions calibrated for frontier-lab research-scientist rounds, with a seven-day drill plan.
+- [PPO and GRPO: Complete Process Explanations](https://fahimfaisal.info/ml_and_llm_learning/08_training_techniques/ppo_process_explanation.html) &mdash; both algorithms walked through step by step, in the order you would say them out loud at a whiteboard.
+- [Reinforcement Learning for LLMs](https://cameronrwolfe.substack.com/p/llm-rl) &mdash; Cameron Wolfe's walk from policy gradients through REINFORCE, PPO and GRPO, with the KL penalty and advantage estimation explained rather than assumed. The source the study guide above is built from.
+- [Post-training notes](https://jxzhangjhu.github.io/blog/tag/post-training/) &mdash; Jiaxin Zhang (Salesforce AI Research) on how frontier labs train models, where training data comes from, and what he learned from RL and agentic-RL interview questions. Three posts under this tag.
+- [Top 24 LLM Interview Questions](https://buildml.substack.com/p/top-24-llm-questions-asked-at-deepmind) &mdash; questions reported by candidates, each with a short model answer: RoPE, scaling laws, KV cache, training stability, MoE, the RLHF pipeline, reward against preference modelling, hallucination, LoRA and evaluation. Broader than post-training, and the company labels are the author's own.
+
+</div>
+
 ---
 
 ## Elsewhere on the web
@@ -128,7 +144,6 @@ Guides and books by other people that I keep coming back to. All free to read on
 
 - [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) &mdash; Karpathy builds backprop, then a transformer, then a tokenizer, from nothing.
 - [The Ultra-Scale Playbook](https://huggingface.co/spaces/nanotron/ultrascale-playbook) &mdash; how training actually works across thousands of GPUs.
-- [Reinforcement Learning for LLMs](https://cameronrwolfe.substack.com/p/llm-rl) &mdash; Cameron Wolfe's walk from policy gradients through REINFORCE, PPO, and GRPO, with the KL penalty and advantage estimation explained rather than assumed.
 
 ### Agents
 
