@@ -154,6 +154,11 @@ Guides and books by other people that I keep coming back to. All free to read on
 - [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) &mdash; when to use an agent and when a workflow is the better call.
 - [Model Context Protocol](https://modelcontextprotocol.io/) &mdash; the spec and docs for the emerging standard for connecting agents to tools.
 
+### ML systems engineering
+
+- [Introduction to Machine Learning Systems](https://mlsysbook.ai/) &mdash; Harvard's CS249r book on the engineering around the model rather than the model itself: where a result's time and energy actually go, and what you trade to fit a trained network into a device budget. Open on the web, [source on GitHub](https://github.com/harvard-edge/cs249r_book).
+- [Model Compression &mdash; study sheet](https://fahimfaisal.info/books/#model-compression-study-sheet) &mdash; two pages condensing that book's chapter 10: the three tiers of lever (structure, precision, execution), when a pruned zero actually saves anything, why quantization comes last, and a worked example decoding GPT-2 XL at 4-bit on a phone. Hosted here; the [full chapter](https://mlsysbook.ai/vol1/10_model_compression/10_model_compression.html) is on the book's site.
+
 ### Systems and serving
 
 - [CUDA Kernels: GPU &amp; Parallel Programming from First Principles](https://arpanpathak.github.io/gpu-parallel-book/) &mdash; GPU programming built up from fundamentals.
