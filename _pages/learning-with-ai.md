@@ -119,6 +119,10 @@ outside writing they are built on.
 - [Top 20 AI Alignment and Safety Interview Questions](https://www.techinterview.net/questions/ai-alignment-and-safety-interview-questions) &mdash; twenty questions with worked answers across four groups: alignment techniques (why SFT alone is not enough, DPO against PPO, ORPO and SimPO, RLAIF and Constitutional AI), reward modelling (Bradley-Terry, ORM against PRM), RL (PPO and the KL penalty, the four-model memory footprint, the move to GRPO, RLVR), and safety (DAN and many-shot jailbreaks, GCG attacks, automated red-teaming with Garak and PyRIT, circuit breakers). Each answer ends with points to raise. Free to read, but written by an anonymous "team" on a commercial interview-prep site, and every answer links to one of their paid guides.
 - [Top 24 LLM Interview Questions](https://buildml.substack.com/p/top-24-llm-questions-asked-at-deepmind) &mdash; questions reported by candidates, each with a short model answer: RoPE, scaling laws, KV cache, training stability, MoE, the RLHF pipeline, reward against preference modelling, hallucination, LoRA and evaluation. Broader than post-training, and the company labels are the author's own.
 
+### Agent evaluation
+
+- [Evaluation Scientist Interview Preparation Guide](https://chatgpt.com/share/e/6b2ac35d-26d0-832b-a0c2-be17b2b0d763) &mdash; agent evaluation worked through on one running example, an insurance claims-review agent: a twelve-way taxonomy of agent failure (retrieval, reasoning, planning, tool selection, arguments, orchestration, state, grounding, calibration, compliance, recovery, and the evaluator itself), how to define task success at both outcome and process level, validating automated evaluators against human experts, and diagnosing reward hacking when evaluator scores rise but task success does not.
+
 </div>
 
 ---
