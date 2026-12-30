@@ -148,6 +148,10 @@ Guides and books by other people that I keep coming back to. All free to read on
 - [Mathematics for Machine Learning](https://mml-book.github.io/) &mdash; the linear algebra, calculus, and probability you actually need.
 - [The Little Book of Deep Learning](https://fleuret.org/francois/lbdl.html) &mdash; the field compressed into an evening's reading. Good for revision.
 
+### Pretraining
+
+- [Training an LLM from Scratch: a Pre-training Handbook](https://github.com/hmason/pretraining-handbook) &mdash; twenty-seven chapters from random weights to a served model: data, tokenization, architecture, scaling laws and sizing the run, the training loop, throughput and memory, debugging, then advanced labs on distributed training that survives interruption and on turning a base model into a verifiable assistant. Costed against three machines &mdash; a single RTX 3090 as the measured reference, a Mac Studio, and rented clusters &mdash; so the compute questions have numbers attached. Comes with executable labs. Hilary Mason is explicit that the text itself is machine-generated and under revision, so treat the figures as a starting point to check rather than a citation.
+
 ### LLM internals
 
 - [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html) &mdash; Karpathy builds backprop, then a transformer, then a tokenizer, from nothing.
